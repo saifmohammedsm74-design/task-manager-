@@ -1,0 +1,6 @@
+# Personal test data
+tasks.json
+
+# Python files
+__pycache__/
+*.pyc
